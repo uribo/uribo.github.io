@@ -52,7 +52,7 @@ NAME_KEYS = ["given", "family", "literal", "name", "suffix",
 def fetch_csl(doi: str) -> dict:
     url = ("https://api.crossref.org/works/" + urllib.parse.quote(doi, safe="/")
            + "/transform/application/vnd.citationstyles.csl+json")
-    agent = "uribo.github.io-sync_refs (https://uribo.github.io)"
+    agent = "uribo.github.io-sync_refs (https://suryu.me)"
     if mailto := os.environ.get("CROSSREF_MAILTO"):
         agent += f" mailto:{mailto}"
     req = urllib.request.Request(url, headers={"User-Agent": agent})

@@ -2,7 +2,7 @@
 
 ## Stack
 
-Quarto website → GitHub Actions → GitHub Pages (user site, root URL `https://uribo.github.io/`). No JS framework, no CMS, no database. Bootstrap 5 (Quarto built-in) + `styles/theme.scss`. Observable JS / D3 only where a specific page needs interactivity.
+Quarto website → GitHub Actions → GitHub Pages (user site with the custom domain `suryu.me`, root URL `https://suryu.me/`; `https://uribo.github.io/` redirects there). No JS framework, no CMS, no database. Bootstrap 5 (Quarto built-in) + `styles/theme.scss`. Observable JS / D3 only where a specific page needs interactivity.
 
 ## Execution and freeze policy
 
@@ -29,4 +29,4 @@ Social cards (X, Facebook, Slack) do not display SVG. The site-wide default imag
 
 ## URL policy
 
-Directory names are public URLs and never change after publication. The three-axis taxonomy lives only in metadata (`research-area`), never in paths — reclassifying a project is a metadata edit, not a move.
+Directory names are public URLs and never change after publication. The custom domain is set in the repository's Pages settings (the Actions build needs no `CNAME` file); DNS for `suryu.me` is at お名前.com. Because this is the account's user site, the custom domain also applies to every other Pages site of the account: `https://uribo.github.io/<repo>/` redirects to `https://suryu.me/<repo>/`. The three-axis taxonomy lives only in metadata (`research-area`), never in paths — reclassifying a project is a metadata edit, not a move.

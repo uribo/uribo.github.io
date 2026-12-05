@@ -1,6 +1,6 @@
 # uribo.github.io
 
-Personal research website of Shinya Uryu — **Human × Environment × Information**. Built with [Quarto](https://quarto.org), deployed to GitHub Pages.
+Personal research website of Shinya Uryu — **Human × Environment × Information**. Built with [Quarto](https://quarto.org), deployed to GitHub Pages at <https://suryu.me/>.
 
 - Contributor / agent instructions: [AGENTS.md](AGENTS.md)
 - Architecture and build pipeline: [docs/architecture.md](docs/architecture.md)
