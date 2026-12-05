@@ -19,7 +19,7 @@ lang: en
 
 website:
   title: "Shinya Uryu"
-  site-url: https://uribo.github.io
+  site-url: https://suryu.me
   description: "Understanding human–environment–information systems through data"
   repo-url: https://github.com/uribo/uribo.github.io
   image: /assets/social/social-preview.png  # 1280x640; source: assets/social/social-preview.html

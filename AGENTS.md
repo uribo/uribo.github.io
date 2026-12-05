@@ -1,6 +1,6 @@
 # AGENTS.md — uribo.github.io
 
-Personal research website of Shinya Uryu (Tokushima University). Built with Quarto, published to GitHub Pages at <https://uribo.github.io/>. This file is the canonical instruction set for all coding agents (Codex, Claude Code); `CLAUDE.md` imports it — edit here, never in both.
+Personal research website of Shinya Uryu (Tokushima University). Built with Quarto, published to GitHub Pages at <https://suryu.me/> (custom domain; `https://uribo.github.io/` redirects there). This file is the canonical instruction set for all coding agents (Codex, Claude Code); `CLAUDE.md` imports it — edit here, never in both.
 
 ## Golden rules
 
